@@ -7,7 +7,8 @@
 </p>
 
 <p align="left">
-	<a href="https://www.linkedin.com/in/sarahdiasv"> 
+	<a href="https://www.linkedin.com/in/sarahdiasv/" target="_blank">
+		<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Sarah%20Dias-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 	</a>
 </p>
 
