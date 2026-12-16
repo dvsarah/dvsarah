@@ -3,7 +3,7 @@
 **`Estudante de Segurança Da Informação`**
 
 <p>
-   Olá! Me chamo Sarah e estou cursando Segurança da Informação na FATEC - São Caetano do Sul. Sou apaixonada por tecnologia, principalmente pelas áreas de segurança, redes e programação. Tenho o objetivo de desenvolver minhas habilidades em Python e automação para gerenciamento de tarefas, sempre com foco contínuo em aprender novas tecnologias para me desenvolver profissionalmente.
+   Olá! Me chamo Sarah e estou cursando Segurança da Informação na FATEC - São Caetano do Sul. Sou apaixonada por tecnologia, principalmente pelas áreas de segurança, redes e programação. Tenho o objetivo de desenvolver minhas habilidades em Python e automação para gerenciamento de tarefas, sempre com foco contínuo em aprender novas tecnologias para me desenvolver profissionalmente. Também busco me desenvolver na área de segurança, principalmente de redes, utilizando ferramentas como Linux, Windows e sistemas de SIEM.
 </p>
 
 <p align="left">
