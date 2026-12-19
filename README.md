@@ -2,15 +2,14 @@
 
 **`Estudante de Segurança Da Informação`**
 
-<p>
-   ## Sobre mim
+<p>Olá! Sou estudante de Segurança da Informação na FATEC São Caetano do Sul e tenho interesse em tecnologia, especialmente nas áreas de cibersegurança, redes, infraestrutura e programação.
+	
+Venho desenvolvendo meus conhecimentos em Python, Linux, Windows, redes de computadores e ferramentas de segurança, por meio de estudos e projetos práticos. Busco compreender diferentes aspectos da segurança da informação, explorando tecnologias, identificando problemas e desenvolvendo soluções.
+	
+Neste perfil, compartilho projetos acadêmicos, laboratórios práticos e aprendizados ao longo da minha jornada na área de tecnologia, sempre buscando ampliar meus conhecimentos e desenvolver minhas habilidades.
 
-	Olá! Sou estudante de Segurança da Informação na FATEC São Caetano do Sul e tenho interesse em tecnologia, especialmente nas áreas de cibersegurança, redes, infraestrutura e programação.
-	
-	Venho desenvolvendo meus conhecimentos em Python, Linux, Windows, redes de computadores e ferramentas de segurança, por meio de estudos e projetos práticos. Busco compreender diferentes aspectos da segurança da informação, explorando tecnologias, identificando problemas e desenvolvendo soluções.
-	
-	Neste perfil, compartilho projetos acadêmicos, laboratórios práticos e aprendizados ao longo da minha jornada na área de tecnologia, sempre buscando ampliar meus conhecimentos e desenvolver minhas habilidades.
 </p>
+
 
 <p align="left">
 	<a href="https://www.linkedin.com/in/sarahdiasv/" target="_blank">
